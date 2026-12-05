@@ -46,3 +46,9 @@
 ## 源码说明
 
 本软件为闭源项目。本仓库只提供产品介绍、界面截图和发布说明，**不包含源代码**。
+
+## License / 版权
+
+Copyright © 2026 lrz199911-coder. All rights reserved. 版权所有，保留所有权利。
+
+Free for personal, non-commercial evaluation only. Redistribution, modification, reverse engineering and commercial use are prohibited without written permission. See [LICENSE](LICENSE).
